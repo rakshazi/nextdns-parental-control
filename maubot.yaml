@@ -1,0 +1,11 @@
+maubot: 0.5.0
+id: me.rakshazi.nextdns-parental-control
+version: 1.0.0
+license: AGPL-3.0-or-later
+modules:
+- nextdns-parental-control
+main_class: NextDNSParentalControl
+config: true
+database: false
+extra_files:
+- base-config.yaml

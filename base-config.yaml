@@ -1,0 +1,17 @@
+whitelist: [] # Who is allowed to use the bot? List of MXIDs, example: ['@user:domain', '@another:domain']
+command_prefix: 'nextdns-parental-control' # Command prefix without !
+url: 'https://api.nextdns.io' # Base URL for NextDNS API, usually don't change this.
+api_key: '' # Your NextDNS API key, you can find it at the bottom of https://my.nextdns.io/account
+profile_id: '' # Your NextDNS profile ID
+categories: # categories to toggle
+  - gaming
+  - video-streaming
+# You don't need to change anything below this line
+text_action_on: 'on' # !nextdns-parental-control on
+text_action_off: 'off' # !nextdns-parental-control off
+text_action_status: 'status' # !nextdns-parental-control status
+text_error: '❌ An error occurred: {}' # An error occurred: Invalid API key
+text_toggle: '✅ Parental control {} for {}' # Parental control enabled for gaming,video-streaming
+text_status: 'ℹ️ Parental control status: {}' # Parental control status:\ngaming: enabled\nvideo-streaming: disabled
+text_enabled: 'enabled'
+text_disabled: 'disabled'
