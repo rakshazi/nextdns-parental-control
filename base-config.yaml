@@ -13,5 +13,6 @@ text_action_status: 'status' # !nextdns-parental-control status
 text_error: '❌ An error occurred: {}' # An error occurred: Invalid API key
 text_toggle: '✅ Parental control {} for {}' # Parental control enabled for gaming,video-streaming
 text_status: 'ℹ️ Parental control status: {}' # Parental control status:\ngaming: enabled\nvideo-streaming: disabled
+text_schedule: '⏲️ Parental control will be automatically {} in {}' # Parental control will be automatically enabled in 1 hour
 text_enabled: 'enabled'
 text_disabled: 'disabled'
